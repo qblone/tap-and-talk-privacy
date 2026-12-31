@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qblone.github.io/tap-and-talk-privacy/sitemap.xml
